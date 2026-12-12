@@ -4,6 +4,11 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    # Wait 7 days after publication before bumping, to stay out of the period right after a
+    # release, when withdrawals and replacements are common. Every entry carries the same wait.
+    # A security update does not wait for it.
+    cooldown:
+      default-days: 7
     groups:
       dependencies:
         patterns:
@@ -13,6 +18,8 @@ updates:
     directory: "/pwa"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
     groups:
       dependencies:
         patterns:
@@ -23,7 +30,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
   - package-ecosystem: "docker-compose"
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
