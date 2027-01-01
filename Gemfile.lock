@@ -107,7 +107,7 @@ GEM
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    js (2.10.1)
+    js (2.11.1)
     json (3.1.0)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
@@ -254,19 +254,19 @@ GEM
       rubocop-performance (>= 1.24)
       rubocop-rails (>= 2.30)
     ruby-progressbar (1.13.0)
-    ruby_wasm (2.10.1)
+    ruby_wasm (2.11.1)
       logger
-    ruby_wasm (2.10.1-aarch64-linux)
+    ruby_wasm (2.11.1-aarch64-linux)
       logger
-    ruby_wasm (2.10.1-aarch64-linux-musl)
+    ruby_wasm (2.11.1-aarch64-linux-musl)
       logger
-    ruby_wasm (2.10.1-arm64-darwin)
+    ruby_wasm (2.11.1-arm64-darwin)
       logger
-    ruby_wasm (2.10.1-x86_64-darwin)
+    ruby_wasm (2.11.1-x86_64-darwin)
       logger
-    ruby_wasm (2.10.1-x86_64-linux)
+    ruby_wasm (2.11.1-x86_64-linux)
       logger
-    ruby_wasm (2.10.1-x86_64-linux-musl)
+    ruby_wasm (2.11.1-x86_64-linux-musl)
       logger
     securerandom (0.4.1)
     sqlite3 (2.11.0)
@@ -371,7 +371,7 @@ CHECKSUMS
   importmap-rails (2.2.3) sha256=7101be2a4dc97cf1558fb8f573a718404c5f6bcfe94f304bf1f39e444feeb16a
   io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
-  js (2.10.1) sha256=c5fb88c60ea936234f818ff240f2ab0c42a57c25ab9b575211fcc4d702d059fb
+  js (2.11.1) sha256=85412caef8906d0383294d7c2913ba06c109d116a909b1317fcddca3cb8b9a22
   json (3.1.0) sha256=3ce7ccf8fde58960177a3a756c31f292a4c1e1dedee884547096a5b0604e3bd8
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
@@ -425,13 +425,13 @@ CHECKSUMS
   rubocop-rails (2.38.0) sha256=6e2b7c532efa95e3050371bec20b8f5b025662acead8bc70ee31f0e3e6fa2f06
   rubocop-rails-omakase (1.1.0) sha256=2af73ac8ee5852de2919abbd2618af9c15c19b512c4cfc1f9a5d3b6ef009109d
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
-  ruby_wasm (2.10.1) sha256=874e0acb783a8326bfb0db892004816c26963a4276a9f719791a8828e53a05f1
-  ruby_wasm (2.10.1-aarch64-linux) sha256=133ab6ad86ff2942a4dd187ae2af87a42bbb31b42fd1ac82f738cbf658649c17
-  ruby_wasm (2.10.1-aarch64-linux-musl) sha256=b92cfb5168d95837fb051c29e395c65129ef469ddd557f498948d1f20eb5bab7
-  ruby_wasm (2.10.1-arm64-darwin) sha256=f106a9b4d8b273592471005460f8c54d89a8913e4fecb9dbab3bd3fc8c20bbc6
-  ruby_wasm (2.10.1-x86_64-darwin) sha256=40291bed5b48c858317a31437e59d56091edda2f2c498b532238eda4cbf044d4
-  ruby_wasm (2.10.1-x86_64-linux) sha256=728e29dc688246572b56dcef1c7b131431d07865320c9b8434dd1ccdfd63db2b
-  ruby_wasm (2.10.1-x86_64-linux-musl) sha256=c4d16572f9a465e460490d0608e817239c5e0ddfc9553f18db2bcaebecbcdd8d
+  ruby_wasm (2.11.1) sha256=6cbff378afc265939947a71068c461eadfaaae6c64a8ce906dcd4ad46468a70c
+  ruby_wasm (2.11.1-aarch64-linux) sha256=353a20867311db937f3c2578cf23a5811ff98be46e2fcf5268dc442b7319bcf1
+  ruby_wasm (2.11.1-aarch64-linux-musl) sha256=35d15b9365203c4328f71b90434f325c167248ab3e4e27ff1421e75dba031429
+  ruby_wasm (2.11.1-arm64-darwin) sha256=ead10c5f03fb9ff200802d1bc9a207faa755563dc67bed5de0f02c1d50feefde
+  ruby_wasm (2.11.1-x86_64-darwin) sha256=064c87d8c9070ea7eb65ae6ce05dcd16d8f1307c49ea2bd015b97d87ec6cab0c
+  ruby_wasm (2.11.1-x86_64-linux) sha256=f9e2739dec3923bf9113878523736baff6f22f359690f422a15cdf922e54d767
+  ruby_wasm (2.11.1-x86_64-linux-musl) sha256=f54fbef3f7b4c82bd8004068438f640fb1375ca79449f5645a44bc8dbc6ef33e
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   sqlite3 (2.11.0) sha256=2f573986b198efd55373261934ca2e0c13e2eae8703d6e751bd13b3f531f6047
   sqlite3 (2.11.0-aarch64-linux-gnu) sha256=62c91c67eaec370f635b65bb38629afee6a495bb9e12353de1549a7e219182da
